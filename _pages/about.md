@@ -7,7 +7,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I'm a third-year [CSE](https://cse.engin.umich.edu/) PhD student at the [University of Michigan](https://umich.edu/), working with [Prof. Mosharaf Chowdhury](https://www.mosharaf.com/). I am affiliated with [SymbioticLab](https://symbioticlab.org/). I am also working as a Member of Technical Staff at [Inferact](https://inferact.ai/). For my research, I'm broadly interested in systems and networking, and I am building [Cornserve](https://cornserve.ai/).
+I'm a third-year [CSE](https://cse.engin.umich.edu/) PhD candidate at the [University of Michigan](https://umich.edu/), working with [Prof. Mosharaf Chowdhury](https://www.mosharaf.com/). I am affiliated with [SymbioticLab](https://symbioticlab.org/). I am also working as a Member of Technical Staff at [Inferact](https://inferact.ai/), building [vLLM](https://github.com/vllm-project/vllm) and [vLLM TorchTPU](https://github.com/vllm-project/vllm-torchtpu). For my research, I'm broadly interested in systems and networking, and I am building [Cornserve](https://cornserve.ai/).
 
 Prior to UMich, I obtained my bachelor's degree in Computer Science at [New York University](https://www.nyu.edu/). I was fortunate to be advised by [Prof. Joseph Bonneau](https://jbonneau.com/), [Prof. Michael Walfish](https://cs.nyu.edu/~mwalfish/) at NYU, and [Prof. Anurag Khandelwal](https://www.anuragkhandelwal.com) at Yale University.
 
@@ -23,7 +23,7 @@ Prior to UMich, I obtained my bachelor's degree in Computer Science at [New York
 <!--- Dec 2023: Joining as a TA for [CSCI-UA.0480-062: Computer Networks](https://anirudhsk.github.io/ug_networks_site/) in Spring 2024!-->
 - Dec 2023: Received two [Dean's Undergraduate Research Fund (DURF)](https://cas.nyu.edu/undergraduate-research/deans-undergraduate-research-fund/DURFG.html) grants. Thank you NYU!
 
-### Publications
+### Selected Publications
 - **Cornserve: A Distributed Serving System for Any-to-Any Multimodal Models** <br/>
 [Jae-Won Chung](https://jaewonchung.me/about.html){: .publication-author }, _Jeff J. Ma_, Jisang Ahn, [Yizhuo Liang](https://yizhuoliang.github.io/){: .publication-author }, Akshay Jajoo, Myungjin Lee, and [Mosharaf Chowdhury](https://www.mosharaf.com/){: .publication-author }<br/>
 [ACM CAIS 2026 Demo](https://www.caisconf.org/), May 2026. [[pdf](https://symbioticlab.org/publications/files/cornserve%3Acaisdemo26/cornserve-cais26.pdf), [code](https://github.com/cornserve-ai/cornserve), [demo](https://www.youtube.com/watch?v=nb8R-vztLRg)]<br/>
